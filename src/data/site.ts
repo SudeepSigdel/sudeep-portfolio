@@ -88,7 +88,7 @@ export const flagships: Flagship[] = [
     ],
     stack: ['scikit-learn', 'XGBoost', 'FastAPI', 'PostgreSQL', 'React', 'Docker'],
     primary: { label: 'Open the research desk', href: '/projects/nepse' },
-    secondary: { label: 'Live app', href: 'https://fyp.sudeepsigdel.com.np' },
+    secondary: { label: 'Live app', href: 'https://kitta.sudeepsigdel.com.np' },
   },
 ];
 
