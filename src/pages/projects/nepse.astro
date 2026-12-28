@@ -44,14 +44,14 @@ const asOf = new Date(bt.generated).toLocaleDateString('en-GB', { day: 'numeric'
 ---
 
 <Project
-  title="NEPSE Signal Desk: stock signals, honestly tested"
+  title="Kitta: stock signals, honestly tested"
   description="A machine learning signal platform for the Nepal Stock Exchange with walk-forward validation, a fee-aware backtester and paper trading."
   path="/projects/nepse"
   themeColor="#0a1018"
 >
   <header class="top">
     <a href="/#work">← Sudeep Sigdel</a>
-    <span class="brand">NEPSE Signal Desk</span>
+    <span class="brand">Kitta</span>
     <a href={live} target="_blank" rel="noopener noreferrer">Open the app ↗</a>
   </header>
 
@@ -161,11 +161,11 @@ const asOf = new Date(bt.generated).toLocaleDateString('en-GB', { day: 'numeric'
       <div class="cols">
         <div>
           <h3>Pipeline</h3>
-          <p>Daily scrape, data audit and cleaning, features, labels, walk-forward retraining and a backtest, run by GitHub Actions. The audit handles swapped dates and unadjusted corporate actions.</p>
+          <p>Daily scrape, data audit and cleaning, features, labels, walk-forward retraining and a backtest, run on a nightly schedule. The audit handles swapped dates and unadjusted corporate actions.</p>
         </div>
         <div>
           <h3>Service</h3>
-          <p>FastAPI with PostgreSQL and Redis: signals, charts, model performance, JWT and Google sign-in, watchlists and portfolios. Shipped with Docker to an Azure VM.</p>
+          <p>FastAPI with PostgreSQL and Redis: signals, charts, model performance, JWT and Google sign-in, watchlists and portfolios. Shipped with Docker to an Oracle Cloud VM.</p>
         </div>
         <div>
           <h3>Practice</h3>

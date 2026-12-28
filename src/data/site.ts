@@ -76,7 +76,7 @@ export const flagships: Flagship[] = [
   },
   {
     theme: 'nepse',
-    title: 'NEPSE Signal Desk',
+    title: 'Kitta',
     kind: 'Machine learning · final-year project',
     headline: 'Stock signals for Nepal, tested without flattering itself.',
     summary:
