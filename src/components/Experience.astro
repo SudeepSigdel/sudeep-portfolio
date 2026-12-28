@@ -3,29 +3,39 @@ import Sprig from './Sprig.astro';
 // Work, teaching, hackathons and the degree: facts from the site and from Sudeep's own story.
 const rows = [
   {
-    when: 'Since August',
-    title: 'Technest Innovation',
-    role: 'Intern',
-    body: 'Working on RestaurantMS, a multi-tenant restaurant and lodge management system that is live in production. Details are under Work.',
-    href: '#work',
+    when: 'Aug – Nov 2026',
+    title: 'TechNest Innovations',
+    role: 'Backend Intern · Bharatpur, Chitwan · 16 weeks',
+    body: 'Backend and full-stack work on software that businesses run on every day.',
+    points: [
+      'MithoServe, a multi-tenant restaurant and lodge system in production: front desk redesign, cash till, bank and co-operative accounts, Bikram Sambat fiscal years, VAT and split billing, and reports.',
+      'PrimeGold, a gold shop management system: tenant subscriptions, cost of goods and profit and loss reports, and tax-office (IRD) reporting.',
+      'A hospital appointment backend in Django REST: a slot engine that prevents double booking, walk-in check-in, audit trail and exports.',
+      'Contributed to a thermal printer gateway app, and helped onboard a client’s staff.',
+    ],
+    stats: [
+      { value: '395', label: 'commits' },
+      { value: '99', label: 'pull requests' },
+      { value: '5', label: 'repositories' },
+    ],
   },
   {
     when: 'May 2026',
     title: 'A FastAPI workshop',
     role: 'Co-organiser and teacher',
-    body: 'Run with a friend: he taught Python, I taught FastAPI. About 15 people came to every session, and many more dropped in. Teaching is the fastest way to find the gaps in what you thought you knew.',
+    body: 'Run with a friend: he taught Python, I taught FastAPI. About 15 people came to every session, and many more dropped in.',
   },
   {
     when: '2024 – 2026',
-    title: 'Hackathons',
-    role: 'CSITAN · Codefest Chitwan · Hult Prize',
-    body: 'CrisisCare, AegisWeb and HumanSign. No trophies yet. The experience, thankfully, is not pending.',
+    title: 'Hackathons and open source',
+    role: 'CSITAN · Codefest Chitwan · Hult Prize · Frogtoberfest',
+    body: 'Where CrisisCare, AegisWeb, HumanSign and Janus started.',
     href: '#work',
   },
   {
-    when: 'Expected 2027',
+    when: 'January 2027',
     title: 'Tribhuvan University',
-    role: 'BSc. CSIT, final year',
+    role: 'BSc. CSIT · Birendra Multiple Campus',
     body: 'Final-year project: NEPSE Signal Desk, a signal platform for the Nepal Stock Exchange.',
     href: '#work',
   },
@@ -47,8 +57,25 @@ const rows = [
               <h3 class="serif">{r.title}</h3>
               <p class="mono role">{r.role}</p>
               <p class="body">
-                {r.body} {r.href && <a href={r.href}>See the project<span class="sr"> ({r.title})</span> ↓</a>}
+                {r.body} {r.href && <a href={r.href}>See the projects<span class="sr"> ({r.title})</span> ↓</a>}
               </p>
+              {r.points && (
+                <ul class="points">
+                  {r.points.map((t) => (
+                    <li>{t}</li>
+                  ))}
+                </ul>
+              )}
+              {r.stats && (
+                <dl class="stats">
+                  {r.stats.map((x) => (
+                    <div>
+                      <dt class="mono muted">{x.label}</dt>
+                      <dd class="serif">{x.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
             </div>
           </li>
         ))
@@ -124,6 +151,30 @@ const rows = [
   .body {
     margin: 0;
     max-width: 58ch;
+  }
+  .points {
+    margin: 1rem 0 0;
+    padding-left: 1.1rem;
+    display: grid;
+    gap: 0.5rem;
+    max-width: 66ch;
+  }
+  .points li::marker {
+    color: var(--ochre);
+  }
+  .stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2.75rem;
+    margin: 1.5rem 0 0;
+  }
+  .stats div {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .stats dd {
+    margin: 0;
+    font-size: 2.25rem;
   }
   .body a {
     white-space: nowrap;

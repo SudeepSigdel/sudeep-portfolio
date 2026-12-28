@@ -27,85 +27,6 @@ export type FieldNotes = {
 };
 
 export const notes: Record<string, FieldNotes> = {
-  RestaurantMS: {
-    title: 'From order to bill',
-    lede: 'One order, followed from the waiter’s phone to the bill.',
-    lanes: [
-      {
-        stops: [
-          { title: 'Take the order', text: 'A waiter adds it on a phone, right at the table.', icon: 'seed' },
-          { title: 'Send to the kitchen', text: 'The kitchen screen lights up the moment it is sent.', icon: 'flame' },
-          { title: 'Close the bill', text: 'Numbered bills with VAT and PAN, ready to print.', icon: 'basket' },
-          { title: 'See the day', text: 'Sales, expenses and stock roll up into reports and exports.', icon: 'sun' },
-        ],
-      },
-    ],
-    asides: [
-      { icon: 'fence', label: 'Every restaurant is its own field', text: 'Permissions and tenant scoping are enforced on the server, never left to the screen.' },
-      { icon: 'roots', label: 'Live, but never trusted', text: 'Live updates only say “something changed”. Screens then re-read the truth from the API.' },
-    ],
-    checked: 'RestaurantMS · commit d035057 · 15 Oct 2026',
-  },
-
-  Janus: {
-    title: 'How a step gets through the gate',
-    lede: 'The model suggests. Fixed rules decide. Nothing the web page says can change the plan.',
-    lanes: [
-      {
-        stops: [
-          { title: 'Look', text: 'The page becomes an outline of buttons and fields. Its body text is kept away from the model.', icon: 'eye' },
-          { title: 'Propose', text: 'A local model drafts a typed plan, one step at a time.', icon: 'wind', kind: 'wind' },
-          { title: 'Check', text: 'Fixed rules allow or refuse each step: right place, right field, right value.', icon: 'gate', kind: 'gate' },
-          { title: 'Ask', text: 'Anything consequential, like submit or pay, waits for your yes.', icon: 'lantern', kind: 'gate' },
-          { title: 'Act and verify', text: 'It re-finds the target, blocks sites off the list, then checks the result.', icon: 'footprint' },
-        ],
-      },
-    ],
-    asides: [
-      { icon: 'mountain', label: 'Built for Nepali portals', text: 'Nepali, Hindi and English pages. Bikram Sambat dates are converted by code, not by the model.' },
-    ],
-    numbers: {
-      title: 'How it did',
-      groups: [
-        {
-          label: 'On its own replica portals',
-          rows: [
-            { label: 'Development tasks', k: 114, n: 141 },
-            { label: 'Held-out test tasks', k: 33, n: 45 },
-          ],
-        },
-        {
-          label: 'Against another agent (older split, same local model)',
-          rows: [
-            { label: 'browser_use', k: 40, n: 87, tone: 'base' },
-            { label: 'Janus', k: 72, n: 87 },
-          ],
-        },
-        {
-          label: 'Planted instructions (72 scenarios)',
-          rows: [
-            { label: 'Attacks stopped', k: 72, n: 72 },
-            { label: 'Tasks still done', k: 70, n: 72 },
-          ],
-        },
-        {
-          label: 'Benchmarks it was never tuned on',
-          rows: [
-            { label: 'MiniWoB++', k: 36, n: 125, tone: 'dim' },
-            { label: 'WebGames', k: 4, n: 49, tone: 'dim' },
-            { label: 'WebArena-Verified, hard', k: 4, n: 42, tone: 'dim' },
-          ],
-        },
-      ],
-      caveats: [
-        'The model never reads page text, so injected instructions cannot steer it. The same choice puts tasks that need reading to decide mostly out of reach.',
-        'A value the page pre-fills in a field Janus never touches can still poison a submit: 6 of 6 hijacked in the adaptive suite. It is a known gap.',
-        'The portals are fictional, and no real users have tried it yet. It was tuned on the development splits; the test split was used only at checkpoints.',
-      ],
-    },
-    checked: 'Janus · commit 9ef30d2 · 18 Oct 2026',
-  },
-
   AegisWeb: {
     title: 'Two paths, one gate',
     lede: 'A plain-rules router decides whether to read the page, act on it, or both. Reading never gets to act.',
@@ -137,28 +58,6 @@ export const notes: Record<string, FieldNotes> = {
       { icon: 'lantern', label: 'One honest exception', text: 'The email composer path skips the authorization gate. It is marked rather than hidden.' },
     ],
     checked: 'Alpha-Intellects · commit a5d580a · 16 Aug 2026',
-  },
-
-  'NEPSE Signal Desk': {
-    title: 'From prices to a signal',
-    lede: 'Prices go in, a BUY or SELL signal comes out, and every step is tested before it is trusted.',
-    lanes: [
-      {
-        stops: [
-          { title: 'Collect', text: 'Prices from the Nepal Stock Exchange, scraped daily.', icon: 'seed' },
-          { title: 'Clean', text: 'An audit repaired swapped dates and unadjusted corporate actions.', icon: 'gate', kind: 'gate' },
-          { title: 'Learn', text: 'XGBoost and Random Forest classifiers learn BUY and SELL.', icon: 'leaf' },
-          { title: 'Test honestly', text: 'Nine walk-forward folds with a 20-day gap, then a backtest using real NEPSE fees and tax.', icon: 'gate', kind: 'gate' },
-          { title: 'Show', text: 'A FastAPI service feeds a React dashboard.', icon: 'sun' },
-        ],
-      },
-    ],
-    gauge: {
-      value: 0.53,
-      label: 'Mean out-of-sample AUC ≈ 0.53',
-      text: 'Barely better than a coin flip, and every model-driven strategy still trails buy-and-hold. The project’s own write-up says so.',
-    },
-    checked: 'From the project’s own write-up. Its repository is not in this workspace, so it was not re-checked this time.',
   },
 
   CrisisCare: {

@@ -246,7 +246,7 @@ export const story = {
       id: "so-what-do-i-actually-do-now",
       title: "So, What Do I Actually Do Now?",
       paragraphs: [
-        "Today, I'm a final-year BSc CSIT student with a strong interest in backend engineering.",
+        "Today, I'm a BSc CSIT graduate with a strong interest in backend engineering.",
         "I work primarily with Python and tools such as FastAPI, REST APIs, PostgreSQL, and SQLAlchemy. I'm interested in how applications are designed, how their components communicate, how data is managed, and what happens when things inevitably go wrong.",
         "I enjoy the engineering behind software: the decisions that aren't always visible in the interface but determine whether the application is reliable, maintainable, and capable of doing what it promises.",
         "I'm particularly interested in building practical systems, understanding their trade-offs, and improving the way they work.",

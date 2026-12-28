@@ -1,0 +1,97 @@
+<!doctype html>
+<!--
+  Source of public/Sudeep_Sigdel_CV.pdf. After editing, rebuild from the repository root (PowerShell):
+  & "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe" --headless --no-pdf-header-footer "--print-to-pdf=$PWD\public\Sudeep_Sigdel_CV.pdf" "$PWD\scripts\resume\resume.html"
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sudeep Sigdel – Resume</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  body { margin: 0; color: #1a1a1a; font: 9.6pt/1.36 Calibri, "Segoe UI", Arial, sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  h1 { margin: 0; font: 400 23pt/1.1 Georgia, serif; }
+  .role { margin: 1pt 0 3pt; font-size: 11pt; color: #7a5310; }
+  .contact { margin: 0; font-size: 9pt; color: #333; }
+  h2 { margin: 9pt 0 4pt; padding-bottom: 1.5pt; border-bottom: 0.8pt solid #7a5310; font: 700 9.6pt Calibri, sans-serif; letter-spacing: 0.09em; text-transform: uppercase; color: #7a5310; }
+  p { margin: 0; }
+  .head { display: flex; justify-content: space-between; gap: 10pt; margin-top: 5pt; }
+  .head b { font-size: 10.2pt; }
+  .head span:last-child { white-space: nowrap; color: #444; }
+  .sub { font-style: italic; color: #444; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin: 0.8pt 0; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 1pt 10pt; margin: 0; }
+  dt { font-weight: 700; }
+  dd { margin: 0; }
+</style>
+</head>
+<body>
+  <h1>Sudeep Sigdel</h1>
+  <p class="role">Backend Engineer</p>
+  <p class="contact">
+    Kawasoti, Nawalpur, Nepal · <a href="mailto:sudeepsigdel123@gmail.com">sudeepsigdel123@gmail.com</a> ·
+    <a href="https://sudeepsigdel.com.np">sudeepsigdel.com.np</a> ·
+    <a href="https://github.com/SudeepSigdel">github.com/SudeepSigdel</a> ·
+    <a href="https://www.linkedin.com/in/sudeepsigdel/">linkedin.com/in/sudeepsigdel</a>
+  </p>
+
+  <h2>Summary</h2>
+  <p>BSc. CSIT graduate and backend engineer working in Python with Django, FastAPI and PostgreSQL. Sixteen weeks on
+  production multi-tenant software (billing, cash, tax and reporting), and independent projects in web-agent safety,
+  developer tooling and machine learning.</p>
+
+  <h2>Experience</h2>
+  <div class="head"><span><b>Backend Intern</b>, TechNest Innovations Pvt. Ltd., Bharatpur</span><span>12 Aug – 30 Nov 2026</span></div>
+  <ul>
+    <li><b>MithoServe</b> (multi-tenant restaurant and lodge system, in production; Django, DRF, PostgreSQL, Redis, Next.js): built the cash till, bank and co-operative accounts, Bikram Sambat fiscal years, split billing, VAT on discounted amounts and financial reports.</li>
+    <li>Redesigned the front desk so staff order, bill and check guests in from one live floor view.</li>
+    <li><b>PrimeGold</b> (gold shop management): tenant subscription lifecycle, COGS and profit and loss reports, weighted-average lot costing and tax-office (IRD) reporting.</li>
+    <li>Built a <b>hospital appointment backend</b> in Django REST: slot engine preventing double booking, walk-in check-in, audit trail, reports and exports.</li>
+    <li>395 commits and 99 pull requests across five repositories, with pytest tests and GitHub Actions CI; helped onboard a client.</li>
+  </ul>
+
+  <h2>Projects</h2>
+  <div class="head"><span><b>Janus</b> – injection-resistant browser agent · <a href="https://github.com/SudeepSigdel/Janus">github.com/SudeepSigdel/Janus</a></span><span>Python, Playwright, Ollama</span></div>
+  <ul>
+    <li>Local model plans from page structure only; deterministic code validates and authorizes every step. 0 of 72 WASP prompt-injection attacks succeeded.</li>
+    <li>Built its Nepali, Hindi and English portal benchmark: 33 of 45 held-out task runs completed; on an earlier split, 72 of 87 against 40 for the browser_use agent with the same model.</li>
+  </ul>
+  <div class="head"><span><b>Thinair</b> – code from your phone, self-hosted · <a href="https://github.com/SudeepSigdel/ThinAir">github.com/SudeepSigdel/ThinAir</a></span><span>FastAPI, Docker</span></div>
+  <ul>
+    <li>Runs Claude Code, Codex or Gemini CLI on a repository inside a locked-down sandbox and returns the diff; also finds the smallest CPU and memory a test suite passes on. About 82 MiB at idle.</li>
+  </ul>
+  <div class="head"><span><b>Printbee</b> – POS printing from an Android phone · <a href="https://printbee.sudeepsigdel.com.np">printbee.sudeepsigdel.com.np</a></span><span>Kotlin, JavaScript</span></div>
+  <ul>
+    <li>Android app for network and USB thermal printers, with a JavaScript SDK and a server relay for other devices (in testing).</li>
+  </ul>
+  <div class="head"><span><b>NEPSE Signal Desk</b> – final-year project · <a href="https://fyp.sudeepsigdel.com.np">fyp.sudeepsigdel.com.np</a></span><span>scikit-learn, XGBoost, FastAPI, React</span></div>
+  <ul>
+    <li>Stock signal platform with a daily data pipeline, 9-fold walk-forward validation (20-day embargo), a fee-and-tax-aware backtester and paper trading.</li>
+    <li>Reports its limits plainly: mean out-of-sample AUC 0.53, and model strategies trail buy-and-hold.</li>
+  </ul>
+  <div class="head"><span><b>Hackathon work</b></span><span></span></div>
+  <ul>
+    <li><b>CrisisCare</b> (solo, 36 hours): disaster relief backend with nearest-resource matching and role-based access.</li>
+    <li><b>AegisWeb</b> (team): in-browser AI agent; built the local model adapter, DOM snapshot extraction and browser controller.</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="head"><span><b>BSc. Computer Science and Information Technology</b>, Tribhuvan University (Birendra Multiple Campus)</span><span>January 2027</span></div>
+
+  <h2>Teaching and activities</h2>
+  <ul>
+    <li>Co-organised a multi-day FastAPI and Python workshop (May 2026) and taught the FastAPI sessions; about 15 attended every one.</li>
+    <li>Hackathons and challenges: CSITAN, Codefest Chitwan, Hult Prize, Frogtoberfest 2026.</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <dl>
+    <dt>Languages</dt><dd>Python, TypeScript, Kotlin, C, C++, C#, Java</dd>
+    <dt>Backend</dt><dd>Django, Django REST framework, Django Channels, FastAPI, REST, WebSockets, JWT, OAuth2, RBAC</dd>
+    <dt>Data and ML</dt><dd>PostgreSQL, Redis, SQLAlchemy, Alembic, MySQL, XGBoost, scikit-learn, pandas, NumPy</dd>
+    <dt>Tools</dt><dd>Git, GitHub Actions, Docker, Linux, pytest, Playwright, Ollama, Postman</dd>
+  </dl>
+</body>
+</html>
