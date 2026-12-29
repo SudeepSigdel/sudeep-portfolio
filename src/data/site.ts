@@ -64,7 +64,7 @@ export const flagships: Flagship[] = [
     kind: 'Open source · self-hosted developer tool',
     headline: 'Work on your code from your phone.',
     summary:
-      'A small server that runs a coding agent (Claude Code, Codex or Gemini CLI) on your repository inside a locked-down Docker sandbox, then shows you the diff. It can also find the smallest CPU and memory your tests still pass on.',
+      'A small server that runs a coding agent (Claude Code, Codex or Gemini CLI) on your repository inside a locked-down Docker sandbox, runs your tests on the change, then shows you the diff. It can also find the smallest CPU and memory your tests still pass on.',
     facts: [
       { value: '~82 MiB', label: 'memory when idle' },
       { value: '3', label: 'coding agents supported' },

@@ -27,16 +27,20 @@ const tiers = ['2 CPU', '1 CPU', '0.5 CPU', '0.25 CPU'];
         <h1>Your dev environment,<br /><span>out of thin air.</span></h1>
         <p class="lede">
           Point Thinair at a GitHub repository from your phone. A coding agent works on it inside a locked-down Docker
-          sandbox, using your own agent login, and you review the diff before anything becomes a pull request.
+          sandbox, using your own agent login. Thinair then runs your tests on the change itself, and you review the diff
+          before anything becomes a pull request.
         </p>
         <div class="cmd">
           <code>{install}</code>
           <button type="button" data-copy={install}>Copy</button>
         </div>
-        <p class="small">It needs a Linux machine or desktop with Docker, and ends with a QR code you scan to sign in.</p>
+        <p class="small">
+          On a server it ends with a QR code you scan to sign in. On Windows with Docker Desktop, there is a{' '}
+          <a href={`${repo}#try-it-on-your-own-computer-first`}>one-line PowerShell install</a> to try it first.
+        </p>
       </div>
       <div class="device">
-        <img src="/projects/thinair/result.webp" alt="Thinair on a phone: an agent task has finished, with its summary and a button to create a pull request" width="640" height="1385" />
+        <img src="/projects/thinair/result.webp" alt="Thinair on a phone: a finished task whose tests passed, also in a clean copy, with buttons to review the changes and create a pull request" width="640" height="1385" />
       </div>
     </section>
 
@@ -52,6 +56,15 @@ const tiers = ['2 CPU', '1 CPU', '0.5 CPU', '0.25 CPU'];
           <figcaption><b>Read the diff.</b> Then open a pull request or download the patch.</figcaption>
         </figure>
       </div>
+    </section>
+
+    <section class="wrap rise">
+      <h2>“All tests pass” is the agent’s claim. Thinair checks it.</h2>
+      <p class="claim">
+        After a task, Thinair runs the project’s tests itself and shows that result apart from what the agent says. It
+        can also test the change in a clean copy of the starting commit, so edited packages or a fake test runner don’t
+        follow. It is evidence, not proof: a change can still rewrite the tests, so you read the diff.
+      </p>
     </section>
 
     <section class="wrap rise profile">
@@ -193,6 +206,10 @@ const tiers = ['2 CPU', '1 CPU', '0.5 CPU', '0.25 CPU'];
   }
   main section.wrap:not(.hero) {
     margin-top: 6rem;
+  }
+  .claim {
+    max-width: 40rem;
+    color: var(--soft);
   }
   .lede {
     max-width: 34rem;
